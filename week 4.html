@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #displayTable{
+        display: flex;
+        justify-content: space-around;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    </style>
+</head>
+<body style="background-color: purple;">
+    <h1 style=" text-align: center;color: blue;">Multiplication Table</h1>
+
+    <span> From</span>
+    <input type="text" style="padding: 10px;" id="input1">
+    <span>to</span>
+    <input type="text" style="padding: 10px;" id="input2">
+    <button onclick="generateTable()" style="background-color: blue; padding: 10px 15px; border: none; color: white; border-radius: 4px;">Generate</button>
+
+    <div id="displayTable"></div>
+    <div id="displayTable" style="width: 100%; padding: 20px;"></div>
+</body>
+<script src="./week 4.js"></script>
+</html>
